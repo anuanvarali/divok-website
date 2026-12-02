@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const whatsapp = "https://wa.me/917559819011";
 
 const categories = [
@@ -5,43 +7,50 @@ const categories = [
     number: "01",
     name: "Corporate Uniforms",
     description: "Professional apparel for modern workplaces.",
-    image: "https://static.wixstatic.com/media/ae0409_8a26653e74a04abb969184f26cc82e79~mv2.jpg/v1/fill/w_711%2Ch_467%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/ae0409_8a26653e74a04abb969184f26cc82e79~mv2.jpg"
+    image: "/images/collection-corporate-uniforms.webp",
+    alt: "Indian corporate professionals wearing tailored office uniforms in a modern workplace"
   },
   {
     number: "02",
     name: "School Uniforms",
     description: "Uniform solutions for educational institutions.",
-    image: "https://gentwith.com/cdn/shop/articles/Uniforms-Ties-For-Schools_e5286b3a-0572-4b37-897f-783ca95d7abe.jpg?v=1768709180"
+    image: "/images/collection-school-uniforms.webp",
+    alt: "Indian teachers and school staff wearing coordinated institutional uniforms"
   },
   {
     number: "03",
     name: "Hospitality Uniforms",
     description: "Professional clothing for hospitality teams.",
-    image: "https://3shospitalitymanagement.com/static/images/service_staffing.webp"
+    image: "/images/collection-hospitality-uniforms.webp",
+    alt: "Indian hospitality professionals including hotel receptionists, chef, and service staff in tailored uniforms"
   },
   {
     number: "04",
     name: "Healthcare Uniforms",
     description: "Professional workwear for healthcare teams.",
-    image: "https://meduniformsupply.com/cdn/shop/files/BUT16723XXS_3741fe42-9dfb-41f9-a5bd-abe955e60503.jpg?v=1754921850&width=1946"
+    image: "/images/collection-healthcare-uniforms.webp",
+    alt: "Indian doctors, nurses, and medical staff wearing clinical coats and scrubs"
   },
   {
     number: "05",
     name: "Industrial Uniforms",
     description: "Practical workwear for industrial environments.",
-    image: "https://www.comfortuniforms.ae/assets/images/uniforms.webp"
+    image: "/images/collection-industrial-uniforms.webp",
+    alt: "Indian factory workers, technicians, and safety personnel wearing industrial workwear and safety gear"
   },
   {
     number: "06",
     name: "Custom Uniforms",
     description: "Customized apparel that reflects your identity.",
-    image: "https://i.etsystatic.com/31411722/r/il/92a305/6779229024/il_fullxfull.6779229024_1ntf.jpg"
+    image: "/images/collection-custom-uniforms.webp",
+    alt: "Indian security officers, housekeeping staff, and facility professionals wearing custom workplace uniforms"
   },
   {
     number: "07",
     name: "Other Products & Accessories",
     description: "Explore complementary products and accessories.",
-    image: "https://www.knotsonline.com/assets/cat-accessories-800w-CDEubbOL.webp"
+    image: "/images/collection-accessories.webp",
+    alt: "Assorted professional uniform accessories including neckties, utility apron, lanyards, cap, and safety vest"
   }
 ];
 
@@ -77,9 +86,13 @@ export default function Home() {
       </header>
 
       <section id="home" className="relative flex min-h-[760px] items-center bg-[#eee7dc] pt-32">
-        <img
-          src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=2000&q=90"
-          alt="Professional industrial work environment"
+        <Image
+          src="/images/hero-indian-workforce.webp"
+          alt="Diverse Indian working professionals wearing tailored uniforms across healthcare, corporate, hospitality, and industrial sectors"
+          width={1376}
+          height={768}
+          preload
+          fetchPriority="high"
           className="absolute inset-0 h-full w-full object-cover opacity-35"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#faf8f3] via-[#faf8f3]/85 to-[#faf8f3]/30" />
@@ -154,9 +167,11 @@ export default function Home() {
           </div>
 
           <div className="relative">
-            <img
-              src="https://static.wixstatic.com/media/eb2ac7_aebada0e26cc4433b8b5a11ef8b34606~mv2.png/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/eb2ac7_aebada0e26cc4433b8b5a11ef8b34606~mv2.png"
-              alt="Professionals showcasing different uniform styles"
+            <Image
+              src="/images/about-indian-uniform-styles.webp"
+              alt="Indian professionals across corporate, healthcare, industrial, hospitality, and security sectors showcasing tailored uniform styles"
+              width={1200}
+              height={896}
               className="h-[430px] w-full object-cover"
             />
             <div className="absolute -bottom-5 -left-5 h-full w-full border border-[#a47d43]/50" />
@@ -193,16 +208,20 @@ export default function Home() {
 
             <div className="grid grid-cols-2 items-center gap-4">
               <div className="h-64 -skew-x-6 overflow-hidden border border-[#d9cdbb] sm:h-80 lg:h-[390px]">
-                <img
-                  src="https://images.squarespace-cdn.com/content/66955f997a7c721c3d7c268b/9290162e-ef48-4d1b-b6c7-4ea0d04cd097/ChatGPT%2BImage%2BMay%2B12%2C%2B2026%2C%2B09_24_21%2BPM.png?content-type=image%2Fpng"
-                  alt="Professional working in an industrial environment"
+                <Image
+                  src="/images/hero-manufacturing-team.webp"
+                  alt="Team of Indian men and women working with industrial sewing machines and fabrics in a modern uniform manufacturing facility"
+                  width={896}
+                  height={1200}
                   className="h-full w-full skew-x-6 scale-110 object-cover"
                 />
               </div>
               <div className="mt-12 h-64 -skew-x-6 overflow-hidden border border-[#d9cdbb] sm:h-80 lg:mt-20 lg:h-[390px]">
-                <img
-                  src="https://static.fibre2fashion.com/Newsresource/images/302/shutterstock-2505613129_313861.jpg"
-                  alt="Workers collaborating in a production environment"
+                <Image
+                  src="/images/hero-garment-stitching.webp"
+                  alt="Indian garment professional carefully stitching and finishing a tailored uniform"
+                  width={896}
+                  height={1200}
                   className="h-full w-full skew-x-6 scale-110 object-cover"
                 />
               </div>
@@ -246,10 +265,11 @@ export default function Home() {
             {categories.map((category) => (
               <article key={category.number} className="group relative overflow-hidden border border-[#e9e2d7] bg-[#eee7dc]">
                 <div className="relative h-72 overflow-hidden">
-                  <img
+                  <Image
                     src={category.image}
-                    alt={category.name}
-                    loading="lazy"
+                    alt={category.alt}
+                    width={960}
+                    height={720}
                     className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#faf8f3] via-transparent to-transparent" />
