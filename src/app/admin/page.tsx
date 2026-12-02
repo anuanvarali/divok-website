@@ -3,8 +3,7 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase/client";
-
-const DEVELOPER_UID = "84c8d4a8-3163-4980-b81b-5a9bf4b6aec8";
+import { DEVELOPER_UID } from "@/lib/supabase/auth";
 
 export default function AdminDashboardPage() {
   const router = useRouter();
