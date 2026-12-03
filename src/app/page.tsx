@@ -89,7 +89,7 @@ export default function Home() {
               confidence and professionalism across industries.
             </p>
 
-            <div className="mt-6 flex flex-col gap-3 min-[380px]:flex-row min-[380px]:flex-wrap sm:mt-8 lg:mt-10 lg:gap-4">
+            <div className="mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap lg:mt-10 lg:gap-4">
               <a
                 href="#products"
                 className="inline-flex min-h-[48px] items-center justify-center rounded-sm bg-[#28251f] px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#faf8f3] transition-colors hover:bg-[#7d5b29] sm:px-8"
@@ -491,7 +491,7 @@ export default function Home() {
               <li>
                 <a
                   href="#home"
-                  className="inline-flex min-h-[44px] items-center text-sm text-[#3d3830] transition-colors hover:text-[#7d5b29]"
+                  className="inline-flex min-h-[44px] min-w-[44px] items-center text-sm text-[#3d3830] transition-colors hover:text-[#7d5b29]"
                 >
                   Home
                 </a>
@@ -499,7 +499,7 @@ export default function Home() {
               <li>
                 <a
                   href="#products"
-                  className="inline-flex min-h-[44px] items-center text-sm text-[#3d3830] transition-colors hover:text-[#7d5b29]"
+                  className="inline-flex min-h-[44px] min-w-[44px] items-center text-sm text-[#3d3830] transition-colors hover:text-[#7d5b29]"
                 >
                   Collections
                 </a>
@@ -507,7 +507,7 @@ export default function Home() {
               <li>
                 <a
                   href="#about"
-                  className="inline-flex min-h-[44px] items-center text-sm text-[#3d3830] transition-colors hover:text-[#7d5b29]"
+                  className="inline-flex min-h-[44px] min-w-[44px] items-center text-sm text-[#3d3830] transition-colors hover:text-[#7d5b29]"
                 >
                   About DIVOK
                 </a>
@@ -515,7 +515,7 @@ export default function Home() {
               <li>
                 <a
                   href="#process"
-                  className="inline-flex min-h-[44px] items-center text-sm text-[#3d3830] transition-colors hover:text-[#7d5b29]"
+                  className="inline-flex min-h-[44px] min-w-[44px] items-center text-sm text-[#3d3830] transition-colors hover:text-[#7d5b29]"
                 >
                   Our Approach
                 </a>
